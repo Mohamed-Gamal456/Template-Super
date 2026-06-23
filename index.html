@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./Style.css">
+    <title>Template-Super</title>
+</head>
+<body>
+    <div class="crud">
+        <div class="container">
+            <div class="head">
+                <h1>Template - Super</h1>
+                <p>Product management system</p>
+            </div>
+            <div class="inputs">
+                <form action="" method="post">
+                    <input type="text" class="input" id="name" placeholder="Product name"><br>
+                    <input onkeyup="getTotal()" type="number" class="inputSub input" id="price" placeholder="Product price">
+                    <input onkeyup="getTotal()" type="number" class="inputSub input" id="tax" placeholder="Product tax">
+                    <input onkeyup="getTotal()" type="number" class="inputSub input" id="ads" placeholder="Product ads">
+                    <input onkeyup="getTotal()" type="number" class="inputSub input" id="discount" placeholder="Product discount"><span id="total"></span><br>
+                    <input type="text" class="input" id="count" placeholder="Product count"><br>
+                    <input type="text" class="input" id="category" placeholder="Product category"><br>
+                    <button type="button" id="submit" class="btn">Add Product</button>
+                </form>
+            </div>
+            <div class="output">
+                <div class="search">
+                    <input type="text" onkeyup="searchProduct(this.value)" id="Search" class="input" placeholder="Search">
+                    <button onclick="searchMoodFun(this.id)" id="searchName" class="btn" value="Search By name">Search By name</button>
+                    <button onclick="searchMoodFun(this.id)" id="searchCategory"  class="btn">Search By category</button>
+                </div>
+                <button class="btn" id="deleta-All" onclick="deleteAll()">Delete All(...)</button>
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>NAME</th>
+                                <th>PRICE</th>
+                                <th>TAX</th>
+                                <th>ADS</th>
+                                <th>DISCOUNT</th>
+                                <th>TOTAL</th>
+                                <th>CATEGORY</th>
+                                <th>UPDATE</th>
+                                <th>DELETE</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="container">
+            <h2>Template - Super</h2>
+            <p>© 2026 CRUDS System. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="./Script.js"></script>
+</body>
+</html>
