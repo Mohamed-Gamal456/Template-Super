@@ -1,0 +1,185 @@
+/* =========================================== */
+/* ==================Main-CSS================= */
+/* =========================================== */
+:root{
+    --section-padding: 60px;
+    --btn-color: #ff0000;
+    --font-color: black;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+}
+.container{
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+@media (min-width: 786px){
+    .container{ width: 750px; }
+}
+@media (min-width: 992px){
+    .container{ width: 970px; }
+}
+@media (min-width: 1200px){
+    .container{ width: 1170px; }
+}
+/* =========================================== */
+/* ==================Header-CSS================ */
+/* =========================================== */
+
+.crud .container .head {
+    text-align: center;
+    color: var(--font-color);
+    padding: var(--section-padding) 0;
+}
+.crud .container .head h1{
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+.crud .container .head p{
+    font-size: 19px;
+    font-weight: 500;
+    text-transform: uppercase;
+    color: #767575;
+}
+
+
+/* =========================================== */
+/* ====================Input================== */
+/* =========================================== */
+.crud .container form{
+    text-align: start;
+}
+.crud .container form .input,
+.output .search .input{
+    outline: none;
+    font-size: 18px;
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 25px;
+    border-radius: 5px;
+    background-color: #ffffff;
+    border: black 2px solid;
+    color: #000000;
+    transition: 0.5s;
+    outline: none;
+}
+.crud .container form .input:focus,
+.output .search .input:focus{
+    background-color: rgb(232, 230, 230);
+    transform: scale(1.03);
+}
+.crud .container form .inputSub{
+    width: 200px;
+}
+.crud .container form span{
+    padding: 13px;
+    border-radius: 8px;
+    background-color: #ff2a2a;
+    color: #fff;
+    margin-left: 10px;
+}
+.crud .container form span::before{
+    content: "Total : ";
+}
+.crud .container form .btn,
+.output .btn{
+    width: 100%;
+    padding: 10px;
+    background-color: var(--btn-color);
+    color: #000000;
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 550;
+    cursor: pointer;
+}
+
+/* =========================================== */
+/* ====================output================= */
+/* =========================================== */
+.output .search{
+    margin: 15px 0;
+    text-align: center;
+}
+
+.output .search .btn{
+    margin-top: 20px;
+    width: 47%;
+    min-width: 320px;
+    padding: 10px;
+    background-color: var(--btn-color);
+    color: #000000;
+    border: none;
+    border-radius: 20px;
+    font-size: 18px;
+    font-weight: 550;
+    cursor: pointer;
+}
+/*-----------table----------*/
+.output .table-container {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+.output .table-container table{
+    width: 100%;
+    max-width: 1170px;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: center;
+    background-color: #fdfdfd;
+    
+}
+
+.output table th,
+.output table td{
+   padding: 10px; 
+   border-bottom: 1px solid #565555;
+   color: #7c7c7c;
+}
+.output table th{
+    background-color: #ff0000;
+    color: black;
+    font-weight: 600;
+}
+.output table td button{
+    padding: 8px 12px;
+    background-color: var(--btn-color);
+    border: none;
+    color: #e0dcdc;
+    border-radius: 8px;
+    cursor: pointer;
+}
+#faild{
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    height: 85px;
+    padding-top: 40px;
+}
+/* =========================================== */
+/* ====================Footer================= */
+/* =========================================== */
+footer {
+    text-align: center;
+    margin-top: 25px;
+    padding: 30px 0;
+    background-color: #000;
+    color: #fff;
+}
+footer .container h2{
+    margin-bottom: 20px;
+}
+footer .container p{
+    color: #a6a5a5;
+}
